@@ -5,10 +5,52 @@
   "show_desc": "Auto-updated daily via GitHub Actions RSS feed for SUC COACHING CENTRE.",
   "articles": [
     {
+      "category": "Assam & Northeast",
+      "headline": "NGT asks panel to inspect Kaziranga hotel project",
+      "summary": "Controversy has surrounded the luxury hotel project, under construction allegedly without mandatory environmental clearance",
+      "link": "https://www.thehindu.com/news/national/assam/ngt-asks-panel-to-inspect-kaziranga-hotel-project/article71823656.ece"
+    },
+    {
+      "category": "Assam & Northeast",
+      "headline": "WWF spotlights 19 lesser-known Himalayan species in three countries",
+      "summary": "The global wildlife conservation organisation will reveal the name of a species per day from International Mountain Day; the first species unveiled is Pallas’ cat",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/wwf-spotlights-19-lesser-known-himalayan-species-in-three-countries/article71803899.ece"
+    },
+    {
+      "category": "Assam & Northeast",
+      "headline": "Assam tribal council bypolls: former BJP ally hopes to regain lost ground",
+      "summary": "The death of a Bodoland Territorial Council member and the elevation of two others as MLAs necessitated the byelections",
+      "link": "https://www.thehindu.com/news/national/assam/assam-tribal-council-bypolls-former-bjp-ally-hopes-to-regain-lost-ground/article71791528.ece"
+    },
+    {
+      "category": "Assam & Northeast",
+      "headline": "Meghalaya High Court grants interim bail to Minister accused in sexual assault case",
+      "summary": "The East Khasi Hills police had added a POCSO clause to a complaint from a 30-year-old woman alleging an ordeal since April 2013",
+      "link": "https://www.thehindu.com/news/national/meghalaya/meghalaya-high-court-grants-interim-bail-to-minister-accused-in-sexual-assault-case/article71779952.ece"
+    },
+    {
+      "category": "Assam & Northeast",
+      "headline": "A judge at the centre of political debate in Bengal",
+      "summary": "Will stand by orders in recruitment scam because ‘corruption has destroyed India’, says judge",
+      "link": "https://www.thehindu.com/news/cities/kolkata/justice-gangopadhyay-crusade-against-corruption-at-the-centre-of-political-storm/article65931201.ece"
+    },
+    {
       "category": "National",
-      "headline": "Yale professor Priyamvada Natarajan explores black holes, invisible universe at Bengaluru talk",
-      "summary": "Titled Cosmic Dawn, the lecture marked the concluding event of the Murty Trust Public Talk 2026",
-      "link": "https://www.thehindu.com/news/national/karnataka/yale-professor-priyamvada-natarajan-explores-black-holes-invisible-universe-at-bengaluru-talk/article71836146.ece"
+      "headline": "Muslims denied representation in boards and corporations, alleges AHINDA leader S.M. Patil Ganihar",
+      "summary": "Responding to Mr. Ganihar’s allegations, Minister M.B. Patil promises to work for the victory of minority candidate in Vijayapura city in the next election",
+      "link": "https://www.thehindu.com/news/national/karnataka/muslims-denied-representation-in-boards-and-corporations-alleges-ahinda-leader-sm-patil-ganihar/article71835143.ece"
+    },
+    {
+      "category": "National",
+      "headline": "Raichur ZP CEO directs officials to submit action plan to tackle drinking water crisis",
+      "summary": "​Raichur Zilla Panchayat Chief Executive Officer Ishwar Kumar Kandoo has stressed that ensuring uninterrupted drinking water supply to affected habitations must be treated as top priority",
+      "link": "https://www.thehindu.com/news/national/karnataka/raichur-zp-ceo-directs-officials-to-submit-action-plan-to-tackle-drinking-water-crisis/article71835380.ece"
+    },
+    {
+      "category": "National",
+      "headline": "Man undergoing de-addiction treatment allegedly assaulted by staff in Gadag taluk",
+      "summary": "A man undergoing treatment at a de-addiction centre in Mallasamudra village of Gadag taluk was allegedly assaulted by two employees after he reportedly complained about lack of basic facilities at the centre",
+      "link": "https://www.thehindu.com/news/national/karnataka/man-undergoing-de-addiction-treatment-allegedly-assaulted-by-staff-in-gadag-taluk/article71836001.ece"
     },
     {
       "category": "National",
@@ -18,27 +60,9 @@
     },
     {
       "category": "National",
-      "headline": "Army divers to join Chinakuri search operation; toll remains at 42",
-      "summary": "34 bodies handed over for post-mortem, eight bodies located, says Chief Minister; presence of water in the underground mine slows down efforts; three, including director of mine operator, surrender before court",
-      "link": "https://www.thehindu.com/news/national/west-bengal/army-divers-to-join-chinakuri-search-operation-toll-remains-at-42/article71835834.ece"
-    },
-    {
-      "category": "National",
-      "headline": "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
-      "summary": "Delhi Police register case on court’s direction following complaint that her name appeared in the New Delhi electoral rolls three years before she acquired Indian citizenship in 1983.",
-      "link": "https://www.thehindu.com/news/national/sonia-gandhi-booked-over-alleged-fraudulent-inclusion-of-name-in-1980-voter-list-fir-registered/article71835498.ece"
-    },
-    {
-      "category": "National",
-      "headline": "₹76.54-crore water pipeline, 104 civic works sanctioned under CM’s urban mission",
-      "summary": "",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/7654-crore-water-pipeline-104-civic-works-sanctioned-under-cms-urban-mission/article71835273.ece"
-    },
-    {
-      "category": "National",
-      "headline": "Questions raised over BKB Transport winning Chinakuri coal mine tender despite debarment order",
-      "summary": "Bharat Coking Coal Limited issued a two-year debarment order against BKB Transport on March 24, 2022. Despite this order, BKB submitted its bid for the Chinakuri mine on September 28, 2022 and Eastern Coalfields Limited technical committee cleared the bid on December 1, 2022",
-      "link": "https://www.thehindu.com/news/national/west-bengal/questions-raised-over-bkb-transport-winning-chinakuri-coal-mine-tender-despite-debarment-order/article71836055.ece"
+      "headline": "Yale professor Priyamvada Natarajan explores black holes, invisible universe at Bengaluru talk",
+      "summary": "Titled Cosmic Dawn, the lecture marked the concluding event of the Murty Trust Public Talk 2026",
+      "link": "https://www.thehindu.com/news/national/karnataka/yale-professor-priyamvada-natarajan-explores-black-holes-invisible-universe-at-bengaluru-talk/article71836146.ece"
     },
     {
       "category": "International",
@@ -51,21 +75,20 @@
       "headline": "UN extends peacekeeping mission in Congo for year",
       "summary": "The resolution extending the mandate of the UN peacekeeping force sets a troop ceiling of 11,500 military personnel, 600 military observers and 1,713 international police",
       "link": "https://www.thehindu.com/news/international/un-extends-peacekeeping-mission-in-congo-for-year/article71836065.ece"
-    },
-    {
-      "category": "International",
-      "headline": "At least 5 killed, over 60 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
-      "summary": "The developments come as Bangladesh faces growing political tensions over Hasina's possible return, with her banned party stepping up protests and the government tightening security across the country",
-      "link": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
-    },
-    {
-      "category": "International",
-      "headline": "U.S. widens vetting for citizenship; seeks phone records of relatives",
-      "summary": "The new form, which will be accepted from January 19, is now 26 pages long, up from 14, and also asks for email addresses applicants have used over the past 10 years",
-      "link": "https://www.thehindu.com/news/international/us-widens-vetting-for-citizenship-seeks-phone-records-of-relatives/article71836061.ece"
     }
   ],
   "questions": [
+    {
+      "q": "Which feature supports small-value digital payments on feature phones or low-connectivity setups in India?",
+      "options": [
+        "NEFT",
+        "RTGS",
+        "UPI123Pay / UPI Lite",
+        "SWIFT"
+      ],
+      "answer": 2,
+      "exp": "UPI Lite and UPI123Pay are designed to make small-value and accessible digital transactions easier."
+    },
     {
       "q": "Which constitutional body conducts civil services examinations in Assam?",
       "options": [
@@ -76,6 +99,17 @@
       ],
       "answer": 1,
       "exp": "The Assam Public Service Commission (APSC) conducts state-level civil services examinations in Assam."
+    },
+    {
+      "q": "Which river forms Majuli, one of the world's largest inhabited river islands?",
+      "options": [
+        "Barak",
+        "Brahmaputra",
+        "Subansiri",
+        "Kopili"
+      ],
+      "answer": 1,
+      "exp": "Majuli is situated on the Brahmaputra River in Assam."
     }
   ]
 }
