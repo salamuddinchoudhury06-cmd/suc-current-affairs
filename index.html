@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUC COACHING CENTRE — Daily Current Affairs & Quiz</title>
+  <style>
+    :root {
+      --navy: #0f2547;
+      --navy-light: #1b3a6b;
+      --gold: #d4a017;
+      --gold-light: #fef3c7;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --green: #16a34a;
+      --green-bg: #dcfce7;
+      --red: #dc2626;
+      --red-bg: #fee2e2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      color: #fff;
+      padding: 1rem 1.25rem;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .brand { display: flex; align-items: center; gap: 0.65rem; }
+    .brand-badge {
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 800;
+      padding: 0.35rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    .brand h1 { font-size: 1.15rem; letter-spacing: 0.3px; }
+    .brand small { display: block; font-size: 0.75rem; color: #cbd5e1; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    nav a, nav button {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.08);
+      cursor: pointer;
+    }
+    nav a:hover, nav button:hover { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+
+    .status-bar {
+      background: #e2e8f0;
+      padding: 0.5rem 1.25rem;
+      font-size: 0.82rem;
+      border-bottom: 1px solid #cbd5e1;
+    }
+    .status-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-weight: 600;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      background: #fff;
+      color: var(--navy);
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    .dot.fallback { background: var(--gold); }
+
+    .container {
+      max-width: 1120px;
+      margin: 1.25rem auto;
+      padding: 0 1rem;
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 1.25rem;
+    }
+    @media (max-width: 860px) {
+      .container { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem;
+      margin-bottom: 1.1rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .section-title {
+      font-size: 1.08rem;
+      color: var(--navy);
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .video-box {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 8px;
+      background: var(--navy);
+      color: #fff;
+    }
+    .video-box iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: 0;
+    }
+    .video-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+      background: linear-gradient(135deg, #0f2547, #1e3a5f);
+    }
+    .play-circle {
+      width: 58px; height: 58px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--navy);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; font-weight: bold;
+      margin-bottom: 0.65rem;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.85rem;
+    }
+    .filter-btn {
+      padding: 0.3rem 0.7rem;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .news-item {
+      border-left: 4px solid var(--navy);
+      padding: 0.7rem 0.9rem;
+      margin-bottom: 0.8rem;
+      background: #f8fafc;
+      border-radius: 0 8px 8px 0;
+    }
+    .news-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+    .badge {
+      background: var(--gold-light);
+      color: #854d0e;
+      font-weight: 600;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+    }
+    .news-item h3 { font-size: 0.98rem; color: var(--navy); margin-bottom: 0.25rem; }
+    .news-item p { font-size: 0.88rem; color: #334155; }
+    .news-link {
+      display: inline-block;
+      margin-top: 0.35rem;
+      font-size: 0.8rem;
+      color: var(--navy-light);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .news-link:hover { text-decoration: underline; }
+
+    .quiz-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+      padding: 0.6rem 0.8rem;
+      background: #f1f5f9;
+      border-radius: 8px;
+      font-size: 0.88rem;
+    }
+    .btn {
+      padding: 0.38rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid var(--navy);
+      background: var(--navy);
+      color: #fff;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .btn.outline { background: #fff; color: var(--navy); }
+    .btn.gold { background: var(--gold); color: var(--navy); border-color: var(--gold); font-weight: 600; }
+
+    .q-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem;
+      margin-bottom: 0.85rem;
+      background: #fff;
+    }
+    .q-title { font-weight: 600; font-size: 0.94rem; margin-bottom: 0.6rem; color: var(--navy); }
+    .opt-btn {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 0.5rem 0.75rem;
+      margin-bottom: 0.4rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    .opt-btn:hover { background: #e2e8f0; }
+    .opt-btn.correct { background: var(--green-bg); border-color: var(--green); color: #14532d; font-weight: 600; }
+    .opt-btn.wrong { background: var(--red-bg); border-color: var(--red); color: #7f1d1d; }
+    .exp-box {
+      margin-top: 0.55rem;
+      padding: 0.55rem 0.75rem;
+      background: var(--gold-light);
+      border-left: 3px solid var(--gold);
+      border-radius: 4px;
+      font-size: 0.83rem;
+      color: #422006;
+    }
+
+    input[type="text"], input[type="url"], select {
+      width: 100%;
+      padding: 0.45rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.88rem;
+    }
+    .sidebar-list { list-style: none; }
+    .sidebar-list li {
+      padding: 0.45rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.86rem;
+    }
+    .sidebar-list li:last-child { border-bottom: 0; }
+    .sidebar-list a { color: var(--navy-light); text-decoration: none; cursor: pointer; }
+    .sidebar-list a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+      border-top: 1px solid var(--border);
+      background: #fff;
+      margin-top: 2rem;
+    }
+    @media print {
+      header, .status-bar, .filters, .quiz-controls button, aside, footer { display: none !important; }
+      .container { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-badge">SUC</div>
+      <div>
+        <h1>SUC COACHING CENTRE</h1>
+        <small>Daily Current Affairs Show &amp; Interactive Q&amp;A Portal</small>
+      </div>
+    </div>
+    <nav>
+      <a href="#show">Daily Show</a>
+      <a href="#news">Current Affairs</a>
+      <a href="#quiz">Daily Q&amp;A Quiz</a>
+      <button onclick="window.print()">Print / PDF</button>
+    </nav>
+  </div>
+</header>
+
+<div class="status-bar">
+  <div class="status-inner">
+    <div>
+      <span class="status-pill" id="statusPill"><span class="dot fallback" id="statusDot"></span> <span id="statusText">Loading feed...</span></span>
+      <span id="liveDateLabel" style="margin-left:0.5rem;color:#475569;font-weight:500;"></span>
+    </div>
+    <div style="display:flex;gap:0.5rem;align-items:center;">
+      <select id="dateSelect" style="width:auto;padding:0.25rem 0.5rem;font-size:0.8rem;"></select>
+      <button class="btn outline" style="padding:0.22rem 0.55rem;font-size:0.78rem;" onclick="loadFeed()">Refresh</button>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <main>
+    <!-- Daily Current Affairs Show -->
+    <section class="card" id="show">
+      <div class="section-title">
+        <span>Daily Current Affairs Show</span>
+        <span id="showDateBadge" style="font-size:0.78rem;color:var(--muted);font-weight:500;"></span>
+      </div>
+      <div class="video-box" id="videoBox"></div>
+      <p id="showDesc" style="margin-top:0.65rem;font-size:0.88rem;color:#334155;"></p>
+    </section>
+
+    <!-- Current Affairs Feed -->
+    <section class="card" id="news">
+      <div class="section-title">
+        <span>Today's Current Affairs</span>
+        <span id="newsCount" style="font-size:0.78rem;color:var(--muted);"></span>
+      </div>
+      <div class="filters" id="categoryFilters"></div>
+      <div id="newsList"></div>
+    </section>
+
+    <!-- Daily MCQ Quiz -->
+    <section class="card" id="quiz">
+      <div class="section-title">
+        <span>Daily Questions &amp; Answers (MCQ Practice)</span>
+        <span id="scoreBadge" style="font-size:0.82rem;color:var(--navy);font-weight:700;">Score: 0 / 0</span>
+      </div>
+      <div class="quiz-controls">
+        <span>Select an option to check your answer instantly.</span>
+        <div style="display:flex;gap:0.4rem;">
+          <button class="btn outline" onclick="toggleAllAnswers()" id="revealBtn">Show All Answers</button>
+          <button class="btn gold" onclick="resetQuiz()">Reset Quiz</button>
+        </div>
+      </div>
+      <div id="quizList"></div>
+    </section>
+  </main>
+
+  <aside>
+    <div class="card">
+      <div class="section-title"><span>Quick Search</span></div>
+      <input type="text" id="searchInput" placeholder="Search headlines or questions..." />
+    </div>
+
+    <div class="card">
+      <div class="section-title"><span>Auto-Update Source</span></div>
+      <p style="font-size:0.82rem;color:var(--muted);margin-bottom:0.5rem;">
+        Automatically checks <code>./daily.json</code> (GitHub Actions). You can also paste a published Google Sheets CSV URL below:
+      </p>
+      <input type="url" id="sheetUrlInput" placeholder="https://docs.google.com/.../pub?output=csv" style="margin-bottom:0.5rem;" />
+      <button class="btn" style="width:100%;" onclick="saveSheetUrl()">Save &amp; Sync Sheet</button>
+    </div>
+
+    <div class="card">
+      <div class="section-title"><span>Recent Archive</span></div>
+      <ul class="sidebar-list" id="archiveList"></ul>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  &copy; 2026 <strong>SUC COACHING CENTRE</strong> — Daily Current Affairs Portal. Built for APSC, ADRE, SSC &amp; UPSC Preparation.
+</footer>
+
+<script>
+const FALLBACK_ARCHIVE = {
+  "2026-12-19": {
+    youtube_id: "",
+    show_title: "Daily Current Affairs Analysis — 19 December 2026",
+    show_desc: "Complete coverage of National, International, Assam & Northeast, Economy, and Science news for competitive exams.",
+    articles: [
+      { category: "Assam & Northeast", headline: "Assam expands digital smart classroom network across districts", summary: "The state education initiative aims to integrate interactive learning modules in government higher secondary schools.", link: "" },
+      { category: "National", headline: "Union Cabinet reviews green energy transmission corridor phase", summary: "Strengthening grid capacity to integrate solar and wind power projects across western and southern states.", link: "" },
+      { category: "Economy & Science", headline: "RBI highlights digital payment growth in rural and semi-urban areas", summary: "UPI Lite and offline payment options continue to drive financial inclusion across India.", link: "" },
+      { category: "International", headline: "Global climate finance working group concludes annual session", summary: "Participating nations discussed funding frameworks for climate adaptation and clean technology transfer.", link: "" }
+    ],
+    questions: [
+      { q: "Which scheme primarily focuses on expanding renewable energy transmission capacity in India?", options: ["Green Energy Corridor", "PM-KISAN", "AMRUT 2.0", "PMGSY"], answer: 0, exp: "The Green Energy Corridor project focuses on evacuating renewable power from generation hubs to the national grid." },
+      { q: "Which payment feature helps boost small-value digital transactions without an active internet connection?", options: ["NEFT", "RTGS", "UPI Lite / UPI123Pay", "SWIFT"], answer: 2, exp: "UPI Lite and UPI123Pay are designed to simplify small-value and feature-phone/offline digital payments in India." },
+      { q: "In which Indian state is the APSC (State Public Service Commission) located?", options: ["Meghalaya", "Assam", "Tripura", "Manipur"], answer: 1, exp: "APSC stands for the Assam Public Service Commission, headquartered in Guwahati, Assam." }
+    ]
+  },
+  "2026-12-18": {
+    youtube_id: "",
+    show_title: "Daily Current Affairs Analysis — 18 December 2026",
+    show_desc: "Key takeaways from PIB, The Hindu, and regional Assam current affairs.",
+    articles: [
+      { category: "National", headline: "National Highway connectivity milestone achieved in Northeast", summary: "New all-weather stretches improve logistics and travel times connecting major district headquarters.", link: "" },
+      { category: "Sports", headline: "Indian shuttlers advance to quarter-finals in international open", summary: "Strong performances recorded in both men's and women's singles draws.", link: "" }
+    ],
+    questions: [
+      { q: "Which organization is responsible for developing and maintaining National Highways in India?", options: ["NHAI", "AAI", "ISRO", "BHEL"], answer: 0, exp: "The National Highways Authority of India (NHAI) is the nodal agency under the Ministry of Road Transport and Highways." }
+    ]
+  }
+};
+
+let archiveData = JSON.parse(JSON.stringify(FALLBACK_ARCHIVE));
+let currentDate = Object.keys(archiveData).sort().reverse()[0];
+let activeCategory = "All";
+let userAnswers = {};
+let revealAll = false;
+
+function setStatus(text, isLive) {
+  document.getElementById("statusText").textContent = text;
+  document.getElementById("statusDot").className = isLive ? "dot" : "dot fallback";
+}
+
+async function loadFeed() {
+  const sheetUrl = localStorage.getItem("suc_sheet_url") || "";
+  if (sheetUrl) {
+    document.getElementById("sheetUrlInput").value = sheetUrl;
+  }
+
+  // 1. Try loading ./daily.json generated by GitHub Actions
+  try {
+    const res = await fetch("./daily.json?t=" + Date.now());
+    if (res.ok) {
+      const data = await res.json();
+      if (data && Array.isArray(data.articles) && data.articles.length > 0) {
+        const d = data.date || new Date().toISOString().slice(0, 10);
+        archiveData[d] = {
+          youtube_id: data.youtube_id || "",
+          show_title: data.show_title || `Daily Current Affairs — ${d}`,
+          show_desc: data.show_desc || "Auto-updated daily via GitHub Actions RSS feed.",
+          articles: data.articles.map(a => ({
+            category: a.category || "National",
+            headline: a.headline || a.title || "",
+            summary: a.summary || "",
+            link: a.link || ""
+          })),
+          questions: Array.isArray(data.questions) && data.questions.length ? data.questions : (FALLBACK_ARCHIVE["2026-12-19"].questions)
+        };
+        currentDate = d;
+        setStatus(`Live GitHub Feed (${d})`, true);
+        populateDates();
+        renderAll();
+        return;
+      }
+    }
+  } catch (e) {
+    // Fallback below
+  }
+
+  setStatus("Local Archive Mode (Ready for GitHub daily.json)", false);
+  populateDates();
+  renderAll();
+}
+
+function saveSheetUrl() {
+  const val = document.getElementById("sheetUrlInput").value.trim();
+  localStorage.setItem("suc_sheet_url", val);
+  alert(val ? "Google Sheet URL saved! Refreshing feed..." : "Cleared Google Sheet URL.");
+  loadFeed();
+}
+
+function populateDates() {
+  const dates = Object.keys(archiveData).sort().reverse();
+  const sel = document.getElementById("dateSelect");
+  const list = document.getElementById("archiveList");
+  sel.innerHTML = dates.map(d => `<option value="${d}" ${d === currentDate ? "selected" : ""}>${d}</option>`).join("");
+  sel.onchange = () => { currentDate = sel.value; userAnswers = {}; revealAll = false; renderAll(); };
+  list.innerHTML = dates.map(d => `<li><a onclick="selectDate('${d}')">${d} — Daily Current Affairs</a></li>`).join("");
+}
+
+function selectDate(d) {
+  currentDate = d;
+  document.getElementById("dateSelect").value = d;
+  userAnswers = {};
+  revealAll = false;
+  renderAll();
+}
+
+function renderAll() {
+  const day = archiveData[currentDate] || FALLBACK_ARCHIVE["2026-12-19"];
+  document.getElementById("liveDateLabel").textContent = currentDate;
+  document.getElementById("showDateBadge").textContent = currentDate;
+  document.getElementById("showDesc").textContent = day.show_desc || "";
+
+  const vBox = document.getElementById("videoBox");
+  if (day.youtube_id) {
+    vBox.innerHTML = `<iframe src="https://www.youtube.com/embed/${day.youtube_id}" allowfullscreen></iframe>`;
+  } else {
+    vBox.innerHTML = `
+      <div class="video-placeholder">
+        <div class="play-circle">&#9654;</div>
+        <h3 style="font-size:1.1rem;margin-bottom:0.25rem;">${day.show_title}</h3>
+        <p style="font-size:0.85rem;color:#cbd5e1;">Add a YouTube Video ID in daily.json to embed today's class automatically.</p>
+      </div>`;
+  }
+
+  const cats = ["All", ...new Set(day.articles.map(a => a.category || "National"))];
+  document.getElementById("categoryFilters").innerHTML = cats.map(c =>
+    `<button class="filter-btn ${c === activeCategory ? "active" : ""}" onclick="setCategory('${c}')">${c}</button>`
+  ).join("");
+
+  renderNews(day);
+  renderQuiz(day);
+}
+
+function setCategory(c) {
+  activeCategory = c;
+  renderAll();
+}
+
+function renderNews(day) {
+  const q = document.getElementById("searchInput").value.toLowerCase();
+  const filtered = day.articles.filter(a =>
+    (activeCategory === "All" || a.category === activeCategory) &&
+    (a.headline.toLowerCase().includes(q) || a.summary.toLowerCase().includes(q))
+  );
+  document.getElementById("newsCount").textContent = `${filtered.length} items`;
+  document.getElementById("newsList").innerHTML = filtered.length ? filtered.map(a => `
+    <article class="news-item">
+      <div class="news-meta">
+        <span class="badge">${a.category}</span>
+        <span>${currentDate}</span>
+      </div>
+      <h3>${a.headline}</h3>
+      <p>${a.summary}</p>
+      ${a.link ? `<a class="news-link" href="${a.link}" target="_blank" rel="noopener">Read full source &rarr;</a>` : ""}
+    </article>
+  `).join("") : `<p style="color:var(--muted);font-size:0.9rem;">No matching current affairs found.</p>`;
+}
+
+function renderQuiz(day) {
+  const qs = day.questions || [];
+  let correct = 0;
+  qs.forEach((item, idx) => {
+    if (userAnswers[idx] === item.answer) correct++;
+  });
+  document.getElementById("scoreBadge").textContent = `Score: ${correct} / ${qs.length}`;
+  document.getElementById("revealBtn").textContent = revealAll ? "Hide Answers" : "Show All Answers";
+
+  document.getElementById("quizList").innerHTML = qs.map((item, idx) => {
+    const picked = userAnswers[idx];
+    const showExp = revealAll || picked !== undefined;
+    return `
+      <div class="q-card">
+        <div class="q-title">Q${idx + 1}. ${item.q}</div>
+        ${item.options.map((opt, oi) => {
+          let cls = "opt-btn";
+          if (revealAll && oi === item.answer) cls += " correct";
+          else if (picked !== undefined) {
+            if (oi === item.answer) cls += " correct";
+            else if (oi === picked) cls += " wrong";
+          }
+          return `<button class="${cls}" onclick="pickAnswer(${idx}, ${oi})">${String.fromCharCode(65 + oi)}. ${opt}</button>`;
+        }).join("")}
+        ${showExp ? `<div class="exp-box"><strong>Answer:</strong> ${String.fromCharCode(65 + item.answer)}. ${item.options[item.answer]}<br/>${item.exp || ""}</div>` : ""}
+      </div>`;
+  }).join("");
+}
+
+function pickAnswer(qIdx, oIdx) {
+  userAnswers[qIdx] = oIdx;
+  renderQuiz(archiveData[currentDate]);
+}
+
+function resetQuiz() {
+  userAnswers = {};
+  revealAll = false;
+  renderQuiz(archiveData[currentDate]);
+}
+
+function toggleAllAnswers() {
+  revealAll = !revealAll;
+  renderQuiz(archiveData[currentDate]);
+}
+
+document.getElementById("searchInput").addEventListener("input", () => renderNews(archiveData[currentDate]));
+loadFeed();
+</script>
+</body>
+</html>
