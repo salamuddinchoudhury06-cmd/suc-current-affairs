@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-19",
+  "youtube_id": "",
+  "show_title": "Daily Current Affairs Analysis — 2026-12-19",
+  "show_desc": "Auto-updated daily via GitHub Actions RSS feed for SUC COACHING CENTRE.",
+  "articles": [
+    {
+      "category": "National",
+      "headline": "Yale professor Priyamvada Natarajan explores black holes, invisible universe at Bengaluru talk",
+      "summary": "Titled Cosmic Dawn, the lecture marked the concluding event of the Murty Trust Public Talk 2026",
+      "link": "https://www.thehindu.com/news/national/karnataka/yale-professor-priyamvada-natarajan-explores-black-holes-invisible-universe-at-bengaluru-talk/article71836146.ece"
+    },
+    {
+      "category": "National",
+      "headline": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages",
+      "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
+      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
+    },
+    {
+      "category": "National",
+      "headline": "Army divers to join Chinakuri search operation; toll remains at 42",
+      "summary": "34 bodies handed over for post-mortem, eight bodies located, says Chief Minister; presence of water in the underground mine slows down efforts; three, including director of mine operator, surrender before court",
+      "link": "https://www.thehindu.com/news/national/west-bengal/army-divers-to-join-chinakuri-search-operation-toll-remains-at-42/article71835834.ece"
+    },
+    {
+      "category": "National",
+      "headline": "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
+      "summary": "Delhi Police register case on court’s direction following complaint that her name appeared in the New Delhi electoral rolls three years before she acquired Indian citizenship in 1983.",
+      "link": "https://www.thehindu.com/news/national/sonia-gandhi-booked-over-alleged-fraudulent-inclusion-of-name-in-1980-voter-list-fir-registered/article71835498.ece"
+    },
+    {
+      "category": "National",
+      "headline": "₹76.54-crore water pipeline, 104 civic works sanctioned under CM’s urban mission",
+      "summary": "",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/7654-crore-water-pipeline-104-civic-works-sanctioned-under-cms-urban-mission/article71835273.ece"
+    },
+    {
+      "category": "National",
+      "headline": "Questions raised over BKB Transport winning Chinakuri coal mine tender despite debarment order",
+      "summary": "Bharat Coking Coal Limited issued a two-year debarment order against BKB Transport on March 24, 2022. Despite this order, BKB submitted its bid for the Chinakuri mine on September 28, 2022 and Eastern Coalfields Limited technical committee cleared the bid on December 1, 2022",
+      "link": "https://www.thehindu.com/news/national/west-bengal/questions-raised-over-bkb-transport-winning-chinakuri-coal-mine-tender-despite-debarment-order/article71836055.ece"
+    },
+    {
+      "category": "International",
+      "headline": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+      "summary": "The President’s remarks also came days after the Defense Ministry said a string of sabotage attempts allegedly coordinated by Russia had been foiled in recent months",
+      "link": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece"
+    },
+    {
+      "category": "International",
+      "headline": "UN extends peacekeeping mission in Congo for year",
+      "summary": "The resolution extending the mandate of the UN peacekeeping force sets a troop ceiling of 11,500 military personnel, 600 military observers and 1,713 international police",
+      "link": "https://www.thehindu.com/news/international/un-extends-peacekeeping-mission-in-congo-for-year/article71836065.ece"
+    },
+    {
+      "category": "International",
+      "headline": "At least 5 killed, over 60 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
+      "summary": "The developments come as Bangladesh faces growing political tensions over Hasina's possible return, with her banned party stepping up protests and the government tightening security across the country",
+      "link": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
+    },
+    {
+      "category": "International",
+      "headline": "U.S. widens vetting for citizenship; seeks phone records of relatives",
+      "summary": "The new form, which will be accepted from January 19, is now 26 pages long, up from 14, and also asks for email addresses applicants have used over the past 10 years",
+      "link": "https://www.thehindu.com/news/international/us-widens-vetting-for-citizenship-seeks-phone-records-of-relatives/article71836061.ece"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which constitutional body conducts civil services examinations in Assam?",
+      "options": [
+        "UPSC",
+        "APSC",
+        "SSC",
+        "RBI"
+      ],
+      "answer": 1,
+      "exp": "The Assam Public Service Commission (APSC) conducts state-level civil services examinations in Assam."
+    }
+  ]
+}
