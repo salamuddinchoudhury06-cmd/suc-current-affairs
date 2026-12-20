@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "youtube_id": "",
-  "show_title": "Daily Current Affairs Analysis — 2026-12-19",
+  "show_title": "Daily Current Affairs Analysis — 2026-12-20",
   "show_desc": "Auto-updated daily via GitHub Actions RSS feed for SUC COACHING CENTRE.",
   "articles": [
     {
@@ -36,48 +36,59 @@
     },
     {
       "category": "National",
-      "headline": "Muslims denied representation in boards and corporations, alleges AHINDA leader S.M. Patil Ganihar",
-      "summary": "Responding to Mr. Ganihar’s allegations, Minister M.B. Patil promises to work for the victory of minority candidate in Vijayapura city in the next election",
-      "link": "https://www.thehindu.com/news/national/karnataka/muslims-denied-representation-in-boards-and-corporations-alleges-ahinda-leader-sm-patil-ganihar/article71835143.ece"
+      "headline": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+      "summary": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
+      "link": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece"
     },
     {
       "category": "National",
-      "headline": "Raichur ZP CEO directs officials to submit action plan to tackle drinking water crisis",
-      "summary": "​Raichur Zilla Panchayat Chief Executive Officer Ishwar Kumar Kandoo has stressed that ensuring uninterrupted drinking water supply to affected habitations must be treated as top priority",
-      "link": "https://www.thehindu.com/news/national/karnataka/raichur-zp-ceo-directs-officials-to-submit-action-plan-to-tackle-drinking-water-crisis/article71835380.ece"
+      "headline": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+      "summary": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
+      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece"
     },
     {
       "category": "National",
-      "headline": "Man undergoing de-addiction treatment allegedly assaulted by staff in Gadag taluk",
-      "summary": "A man undergoing treatment at a de-addiction centre in Mallasamudra village of Gadag taluk was allegedly assaulted by two employees after he reportedly complained about lack of basic facilities at the centre",
-      "link": "https://www.thehindu.com/news/national/karnataka/man-undergoing-de-addiction-treatment-allegedly-assaulted-by-staff-in-gadag-taluk/article71836001.ece"
-    },
-    {
-      "category": "National",
-      "headline": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages",
+      "headline": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
       "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
     },
     {
       "category": "National",
-      "headline": "Yale professor Priyamvada Natarajan explores black holes, invisible universe at Bengaluru talk",
-      "summary": "Titled Cosmic Dawn, the lecture marked the concluding event of the Murty Trust Public Talk 2026",
-      "link": "https://www.thehindu.com/news/national/karnataka/yale-professor-priyamvada-natarajan-explores-black-holes-invisible-universe-at-bengaluru-talk/article71836146.ece"
+      "headline": "INLD leader alleges regional bias in Haryana’s medical faculty pay policy",
+      "summary": "",
+      "link": "https://www.thehindu.com/news/national/haryana/inld-leader-alleges-regional-bias-in-haryanas-medical-faculty-pay-policy/article71836351.ece"
+    },
+    {
+      "category": "National",
+      "headline": "Degree, with a side of dowry",
+      "summary": "India’s educated elite haven’t abandoned dowry; they’ve just priced their sons higher because of their education. Sometimes the demands are in gold; sometimes, they’re given a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments, ",
+      "link": "https://www.thehindu.com/news/national/maharashtra/degree-with-a-side-of-dowry/article71823674.ece"
     },
     {
       "category": "International",
-      "headline": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
-      "summary": "The President’s remarks also came days after the Defense Ministry said a string of sabotage attempts allegedly coordinated by Russia had been foiled in recent months",
-      "link": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece"
+      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "summary": "Benjamin Netanyahu has accused Mr. Eisenkot, a former military chief, of aligning with ‘terror supporters’",
+      "link": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece"
     },
     {
       "category": "International",
-      "headline": "UN extends peacekeeping mission in Congo for year",
-      "summary": "The resolution extending the mandate of the UN peacekeeping force sets a troop ceiling of 11,500 military personnel, 600 military observers and 1,713 international police",
-      "link": "https://www.thehindu.com/news/international/un-extends-peacekeeping-mission-in-congo-for-year/article71836065.ece"
+      "headline": "Three people survive strike on drug boat in Pacific, U.S. military says",
+      "summary": "Confirmed ‌intelligence ⁠revealed the vessel’s active involvement in ⁠narco-trafficking, according to Southern Command.",
+      "link": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece"
     }
   ],
   "questions": [
+    {
+      "q": "Which scheme primarily focuses on expanding renewable energy transmission capacity in India?",
+      "options": [
+        "Green Energy Corridor",
+        "PM-KISAN",
+        "AMRUT 2.0",
+        "PMGSY"
+      ],
+      "answer": 0,
+      "exp": "The Green Energy Corridor strengthens grid infrastructure to evacuate renewable power into the national grid."
+    },
     {
       "q": "Which feature supports small-value digital payments on feature phones or low-connectivity setups in India?",
       "options": [
@@ -99,17 +110,6 @@
       ],
       "answer": 1,
       "exp": "The Assam Public Service Commission (APSC) conducts state-level civil services examinations in Assam."
-    },
-    {
-      "q": "Which river forms Majuli, one of the world's largest inhabited river islands?",
-      "options": [
-        "Barak",
-        "Brahmaputra",
-        "Subansiri",
-        "Kopili"
-      ],
-      "answer": 1,
-      "exp": "Majuli is situated on the Brahmaputra River in Assam."
     }
   ]
 }
