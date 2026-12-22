@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "youtube_id": "",
-  "show_title": "Daily Current Affairs Analysis — 2026-12-21",
+  "show_title": "Daily Current Affairs Analysis — 2026-12-22",
   "show_desc": "Auto-updated daily via GitHub Actions RSS feed for SUC COACHING CENTRE.",
   "articles": [
     {
@@ -36,48 +36,59 @@
     },
     {
       "category": "National",
-      "headline": "India at historic juncture with women’s reservation and trade deals: PM Modi",
-      "summary": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
-      "link": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece"
+      "headline": "New Parliament building cost overshoots original estimate by ₹304 crore, informs govt",
+      "summary": "Mr. Brittas also sought details of the reported proposal to identify approximately 54 acres for additional residential accommodation for Member of Parliaments in anticipation of the proposed expansion of the Lok Sabha",
+      "link": "https://www.thehindu.com/news/national/new-parliament-building-cost-overshoots-original-estimate-by-304-crore-informs-govt/article71841742.ece"
     },
     {
       "category": "National",
-      "headline": "Trial and error",
-      "summary": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention his health deteriorated. His death has renewed scrutiny of c",
-      "link": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece"
+      "headline": "Only 1% of ‘degraded’ forest land taken up for restoration under Centre’s Green Credit Programme",
+      "summary": "Telangana has identified the largest area, 3,897.65 hectares, but only 597.54 hectares have been approved, and none has been selected by private entities and other participating organisations so far",
+      "link": "https://www.thehindu.com/news/national/only-1-of-degraded-forest-land-taken-up-for-restoration-under-centres-green-credit-programme/article71841388.ece"
     },
     {
       "category": "National",
-      "headline": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
-      "summary": "In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpose of a mathematical proof. He will be the featured speaker at the second edition of the TNQ Distinguished Lectures in Mathematics at IIT",
-      "link": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece"
+      "headline": "Congress flays attempts to diminish Mahatma Gandhi’s stature in Rajasthan school textbooks",
+      "summary": "The new history textbook of class XI, published by the Rajasthan Board of Secondary Education, has confined Mahatma Gandhi to a few references in different sections",
+      "link": "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece"
     },
     {
       "category": "National",
-      "headline": "Efforts initiated to strengthen air cargo infrastructure in Coimbatore",
-      "summary": "For the benefit of industries across Coimbatore, Tiruppur, Erode, the Nilgiris and Karur districts, there is a need to develop Coimbatore International Airport as a major regional air cargo gateway for South India, complementing the established hubs in Chennai and Bengaluru",
-      "link": "https://www.thehindu.com/news/cities/Coimbatore/efforts-initiated-to-strengthen-air-cargo-infrastructure-in-coimbatore/article71839040.ece"
+      "headline": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
+      "summary": "Three personnel of the Jharkhand Jaguar were killed and three others, including one Assistant Sub-Inspector/Radio Operator of the CRPF, were grievously injured.",
+      "link": "https://www.thehindu.com/news/national/bihar/nia-recovers-ammunition-in-2021-lanjhi-ied-blast-case-of-jharkhand/article71842982.ece"
     },
     {
       "category": "National",
-      "headline": "AMPRS develops plant-based mosquito-repellent cream",
-      "summary": "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours",
-      "link": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece"
+      "headline": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
+      "summary": "The assets include 20 flats across Mumbai, Virar and Gujarat, bank deposits and seized cash; the two accused have 30 previous cases registered against them",
+      "link": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece"
     },
     {
       "category": "International",
-      "headline": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-      "summary": "The master of ‌a ⁠bulk carrier in ⁠the Strait of Hormuz reported being struck by an unknown projectile ​on the ‌starboard quarter, which started a fire, says United Kingdom Maritime Trade Operations",
-      "link": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece"
+      "headline": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says",
+      "summary": "Morocco's Interior Ministry said 534 minors, including 400 unaccompanied, have returned to Morocco since August 2, via the fence between Ceuta and the neighbouring Moroccan town of Fnideq",
+      "link": "https://www.thehindu.com/news/international/nearly-4000-unaccompanied-minors-stranded-in-spains-ceuta-government-says/article71843625.ece"
     },
     {
       "category": "International",
-      "headline": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
-      "summary": "Israel's new government led by Prime Minister Gadi Eisenkot has been trying to rebuild its foreign relations since coming to office this month",
-      "link": "https://www.thehindu.com/news/international/french-fm-urges-israel-to-withdraw-troops-from-lebanon-slams-settlement-expansion/article71839314.ece"
+      "headline": "U.S. House of Representative passes resolution recognising contributions of Indian-Americans",
+      "summary": "The resolution urged the U.S. government to educate the public on the Indian-American community's contributions and uplift their stories and voices",
+      "link": "https://www.thehindu.com/news/international/us-house-of-representative-passes-resolution-recognising-contributions-of-indian-americans/article71843623.ece"
     }
   ],
   "questions": [
+    {
+      "q": "Which feature supports small-value digital payments on feature phones or low-connectivity setups in India?",
+      "options": [
+        "NEFT",
+        "RTGS",
+        "UPI123Pay / UPI Lite",
+        "SWIFT"
+      ],
+      "answer": 2,
+      "exp": "UPI Lite and UPI123Pay are designed to make small-value and accessible digital transactions easier."
+    },
     {
       "q": "Which constitutional body conducts civil services examinations in Assam?",
       "options": [
@@ -99,17 +110,6 @@
       ],
       "answer": 1,
       "exp": "Majuli is situated on the Brahmaputra River in Assam."
-    },
-    {
-      "q": "Kaziranga National Park is most famous for protecting which species?",
-      "options": [
-        "Snow Leopard",
-        "Great Indian One-Horned Rhinoceros",
-        "Asiatic Lion",
-        "Hangul"
-      ],
-      "answer": 1,
-      "exp": "Kaziranga National Park in Assam is a UNESCO World Heritage Site renowned for the Great Indian One-Horned Rhinoceros."
     }
   ]
 }
