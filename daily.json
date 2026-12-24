@@ -1,9 +1,15 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "youtube_id": "",
-  "show_title": "Daily Current Affairs Analysis — 2026-12-23",
+  "show_title": "Daily Current Affairs Analysis — 2026-12-24",
   "show_desc": "Auto-updated daily via GitHub Actions RSS feed for SUC COACHING CENTRE.",
   "articles": [
+    {
+      "category": "Assam & Northeast",
+      "headline": "Assam CM Sarma attributes rising kidney ailments to ‘fertilizer jihad’",
+      "summary": "Himanta Biswa Sarma’s use of the term follows a campaign to expel Bengali-speaking Muslim vendors, labourers and settlers from parts of eastern Assam",
+      "link": "https://www.thehindu.com/news/national/assam/assam-cm-sarma-attributes-rising-kidney-ailments-to-fertilizer-jihad/article71849217.ece"
+    },
     {
       "category": "Assam & Northeast",
       "headline": "NGT asks panel to inspect Kaziranga hotel project",
@@ -29,52 +35,46 @@
       "link": "https://www.thehindu.com/news/national/meghalaya/meghalaya-high-court-grants-interim-bail-to-minister-accused-in-sexual-assault-case/article71779952.ece"
     },
     {
-      "category": "Assam & Northeast",
-      "headline": "A judge at the centre of political debate in Bengal",
-      "summary": "Will stand by orders in recruitment scam because ‘corruption has destroyed India’, says judge",
-      "link": "https://www.thehindu.com/news/cities/kolkata/justice-gangopadhyay-crusade-against-corruption-at-the-centre-of-political-storm/article65931201.ece"
+      "category": "National",
+      "headline": "Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety",
+      "summary": "Considering it a \"serious issue\" of human rights violation, the National Human Rights Commission (NHRC) sought detailed reports from the authorities within one week, the rights body said",
+      "link": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece"
     },
     {
       "category": "National",
-      "headline": "The Madras in Baroda",
-      "summary": "Madras, as a Presidency capital, had strong interactions with faraway Baroda, or Vadodara as it calls itself now",
-      "link": "https://www.thehindu.com/news/cities/chennai/the-madrasinbaroda/article71845075.ece"
+      "headline": "Flydubai Captain 'HERO' Smit Machchhar meets PM Modi along with family",
+      "summary": "Soon after the incident at the end of September, PM Modi had spoken to Smit Machchhar over the phone on October 2, when he was still in a hospital undergoing treatment",
+      "link": "https://www.thehindu.com/news/national/flydubai-captain-hero-smit-machchhar-meets-pm-modi-along-with-family/article71851281.ece"
     },
     {
       "category": "National",
-      "headline": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
-      "summary": "Due to a failed monsoon, hydropower generation in the State declined in 2026, leading to power outages and efforts by the State government to increase coal procurement; this will probably only worsen in 2027",
-      "link": "https://www.thehindu.com/news/national/karnataka//article71845134.ece"
+      "headline": "Rahul Gandhi stopped from visiting Chinakuri mine site, meets family members of victims",
+      "summary": "The Congress leader met the families of the deceased and missing workers in Asansol and urged the government to provide all promised compensation and aid",
+      "link": "https://www.thehindu.com/news/national/west-bengal/rahul-gandhi-west-bengal-visit-blast-hit-chinakuri-mine/article71848149.ece"
     },
     {
       "category": "National",
-      "headline": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
-      "summary": "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-passed-to-rule-india-for-100-years-dr-farooq-abdullah/article71841872.ece"
+      "headline": "Noida workers’ protest cases: Allahabad HC grants bail to activists incarcerated for eight months",
+      "summary": "Seven activists have been granted bail in their 24 pending applications. Another activist had been granted bail in all cases earlier this month. The U.P. Police has charged them all with ‘Pakistan links’ and conspiracy for violence after incidents of violence during the April 13 ",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-high-court-grants-bail-to-activists-incarcerated-for-eight-months-in-noida-workers-protest-cases/article71849949.ece"
     },
     {
       "category": "National",
-      "headline": "Andhra Pradesh SIR 2026 | Final electoral roll puts total voter count at 3.78 crore",
-      "summary": "Voters can verify their details online at ceoandhra.nic.in or voters.eci.gov.in, and eligible unregistered citizens may still apply during continuous updation",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-puts-total-voter-count-at-378-crore-after-sir/article71845393.ece"
-    },
-    {
-      "category": "National",
-      "headline": "Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter",
-      "summary": "",
-      "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-seeks-affidavit-from-west-bengal-government-on-samserganj-encounter/article71845003.ece"
+      "headline": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+      "summary": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
+      "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece"
     },
     {
       "category": "International",
-      "headline": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-      "summary": "The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to their approach to Iran",
-      "link": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece"
+      "headline": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+      "summary": "The Trump administration says the U.S. and China will extend their trade truce by six months until July 10, 2027",
+      "link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece"
     },
     {
       "category": "International",
-      "headline": "Bolivia says 35 miners trapped after deadly El Nino floods",
-      "summary": "El Nino, a naturally recurring weather pattern that warms the waters of the tropical Pacific, has been causing havoc across Latin America, intensifying droughts in some places and bringing deadly flooding to others",
-      "link": "https://www.thehindu.com/news/international/bolivia-says-miners-trapped-after-deadly-el-nino-floods/article71846852.ece"
+      "headline": "Ukraine truce starts after day of massive Russian attacks",
+      "summary": "Hours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement",
+      "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece"
     }
   ],
   "questions": [
