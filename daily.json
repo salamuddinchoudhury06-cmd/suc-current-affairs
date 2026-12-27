@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "youtube_id": "",
-  "show_title": "Daily Current Affairs Analysis — 2026-12-26",
+  "show_title": "Daily Current Affairs Analysis — 2026-12-27",
   "show_desc": "Auto-updated daily via GitHub Actions RSS feed for SUC COACHING CENTRE.",
   "articles": [
     {
@@ -36,59 +36,48 @@
     },
     {
       "category": "National",
-      "headline": "NRC should not be rushed, says BJP ally in Manipur",
-      "summary": "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported",
-      "link": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece"
+      "headline": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
+      "summary": "Chingenh village lies along the southern coast of the island, where the transhipment port component of the Union government’s Great Nicobar Island project is being planned",
+      "link": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece"
     },
     {
       "category": "National",
-      "headline": "Havoc on holy hillock: Sabarimala pilgrimage hit by rush, gaps in coordination",
-      "summary": "A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis",
-      "link": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece"
+      "headline": "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
+      "summary": "Injured shifted to Bhimadole and Eluru Government Hospitals, says police",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-51-students-from-telangana-overturns-in-aps-eluru-minor-injuries-reported/article71861210.ece"
     },
     {
       "category": "National",
-      "headline": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
-      "summary": "Irrigation Minister Uttam Kumar Reddy expressed satisfaction over the Centre’s approval for its expansion into a six-lane, access-controlled highway of the 226.30-km stretch of National Highway-65 at a total capital cost of ₹ 10,287.08 crore",
-      "link": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece"
+      "headline": "Easy loans, endless debt for Odisha women",
+      "summary": "Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have deepen",
+      "link": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece"
     },
     {
       "category": "National",
-      "headline": "Congress takes organisation beyond block level in Haryana for the first time",
-      "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
-      "link": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece"
+      "headline": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
+      "summary": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece"
     },
     {
       "category": "National",
-      "headline": "India, Nepal committed to taking ties to new heights: Modi",
-      "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
-      "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece"
+      "headline": "Cochin Carnival: curbs on traffic to Fort Kochi",
+      "summary": "",
+      "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-curbs-on-traffic-to-fort-kochi/article71860142.ece"
     },
     {
       "category": "International",
-      "headline": "Russian missiles target Kyiv after Christmas truce ends",
-      "summary": "At least two explosions were heard on either side of midnight (2200 GMT) in the Ukrainian capital, about an hour after the 48-hour truce had finished",
-      "link": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece"
+      "headline": "Israeli military says it struck Hezbollah’s chief of staff",
+      "summary": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
+      "link": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece"
     },
     {
       "category": "International",
-      "headline": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-      "summary": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
-      "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+      "headline": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+      "summary": "A sea of shouting protesters spilt onto Tel Aviv’s main highway after police, who deployed 2,000 officers, had closed it",
+      "link": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece"
     }
   ],
   "questions": [
-    {
-      "q": "Which feature supports small-value digital payments on feature phones or low-connectivity setups in India?",
-      "options": [
-        "NEFT",
-        "RTGS",
-        "UPI123Pay / UPI Lite",
-        "SWIFT"
-      ],
-      "answer": 2,
-      "exp": "UPI Lite and UPI123Pay are designed to make small-value and accessible digital transactions easier."
-    },
     {
       "q": "Which constitutional body conducts civil services examinations in Assam?",
       "options": [
@@ -110,6 +99,17 @@
       ],
       "answer": 1,
       "exp": "Majuli is situated on the Brahmaputra River in Assam."
+    },
+    {
+      "q": "Kaziranga National Park is most famous for protecting which species?",
+      "options": [
+        "Snow Leopard",
+        "Great Indian One-Horned Rhinoceros",
+        "Asiatic Lion",
+        "Hangul"
+      ],
+      "answer": 1,
+      "exp": "Kaziranga National Park in Assam is a UNESCO World Heritage Site renowned for the Great Indian One-Horned Rhinoceros."
     }
   ]
 }
