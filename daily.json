@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "youtube_id": "",
-  "show_title": "Daily Current Affairs Analysis — 2026-12-27",
+  "show_title": "Daily Current Affairs Analysis — 2026-12-28",
   "show_desc": "Auto-updated daily via GitHub Actions RSS feed for SUC COACHING CENTRE.",
   "articles": [
     {
@@ -36,48 +36,59 @@
     },
     {
       "category": "National",
-      "headline": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
-      "summary": "Chingenh village lies along the southern coast of the island, where the transhipment port component of the Union government’s Great Nicobar Island project is being planned",
-      "link": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece"
+      "headline": "Tipra Motha dissolved all committees in a sudden move",
+      "summary": "Though the party said the decision was part of an internal reshuffle matter, sources said the party felt to include leaders who are exclusively loyal to Pradyot Kishore Debbarman",
+      "link": "https://www.thehindu.com/news/national/tripura/tipra-motha-dissolved-all-committees-in-a-sudden-move/article71863782.ece"
     },
     {
       "category": "National",
-      "headline": "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
-      "summary": "Injured shifted to Bhimadole and Eluru Government Hospitals, says police",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-51-students-from-telangana-overturns-in-aps-eluru-minor-injuries-reported/article71861210.ece"
+      "headline": "Manoj Jarange ends hunger strike on ninth day after government assurances, warns of Mumbai agitation",
+      "summary": "Government agrees to begin making 58 lakh Kunbi records publicly available from December 28; Jarange gives government three months to fulfil its promises",
+      "link": "https://www.thehindu.com/news/national/maharashtra/manoj-jarange-ends-hunger-strike-on-ninth-day-after-government-assurances-warns-of-mumbai-agitation/article71862911.ece"
     },
     {
       "category": "National",
-      "headline": "Easy loans, endless debt for Odisha women",
-      "summary": "Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have deepen",
-      "link": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece"
+      "headline": "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
+      "summary": "Mr. Amritpal, the chief of Waris Punjab De, has been held in Assam's Dibrugarh jail since his arrest in April 2023 following the February 2023 attack on the Ajnala police station in Amritsar district",
+      "link": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece"
     },
     {
       "category": "National",
-      "headline": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
-      "summary": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece"
-    },
-    {
-      "category": "National",
-      "headline": "Cochin Carnival: curbs on traffic to Fort Kochi",
+      "headline": "Nature enthusiasts explore biodiversity at Narsingi",
       "summary": "",
-      "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-curbs-on-traffic-to-fort-kochi/article71860142.ece"
+      "link": "https://www.thehindu.com/news/national/telangana/nature-enthusiasts-explore-biodiversity-at-narsingi/article71862046.ece"
+    },
+    {
+      "category": "National",
+      "headline": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
+      "summary": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board’s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Keralites, he remains the lyricist who penned the evocative melodies of ‘Oru Vadakkan Veeragadha’",
+      "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece"
     },
     {
       "category": "International",
-      "headline": "Israeli military says it struck Hezbollah’s chief of staff",
-      "summary": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
-      "link": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece"
+      "headline": "Radomir Saicic, from chemistry professor to Serbia's president",
+      "summary": "His victory came three months after nationalist leader Aleksandar Vucic, who dominated Serbian politics for 14 years, cut short his second presidential term to run for prime minister, only to suffer a crushing electoral defeat",
+      "link": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece"
     },
     {
       "category": "International",
-      "headline": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-      "summary": "A sea of shouting protesters spilt onto Tel Aviv’s main highway after police, who deployed 2,000 officers, had closed it",
-      "link": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece"
+      "headline": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+      "summary": "The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology",
+      "link": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
     }
   ],
   "questions": [
+    {
+      "q": "Which feature supports small-value digital payments on feature phones or low-connectivity setups in India?",
+      "options": [
+        "NEFT",
+        "RTGS",
+        "UPI123Pay / UPI Lite",
+        "SWIFT"
+      ],
+      "answer": 2,
+      "exp": "UPI Lite and UPI123Pay are designed to make small-value and accessible digital transactions easier."
+    },
     {
       "q": "Which constitutional body conducts civil services examinations in Assam?",
       "options": [
@@ -99,17 +110,6 @@
       ],
       "answer": 1,
       "exp": "Majuli is situated on the Brahmaputra River in Assam."
-    },
-    {
-      "q": "Kaziranga National Park is most famous for protecting which species?",
-      "options": [
-        "Snow Leopard",
-        "Great Indian One-Horned Rhinoceros",
-        "Asiatic Lion",
-        "Hangul"
-      ],
-      "answer": 1,
-      "exp": "Kaziranga National Park in Assam is a UNESCO World Heritage Site renowned for the Great Indian One-Horned Rhinoceros."
     }
   ]
 }
