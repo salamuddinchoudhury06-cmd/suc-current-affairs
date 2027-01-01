@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "youtube_id": "",
-  "show_title": "Daily Current Affairs Analysis — 2026-12-31",
+  "show_title": "Daily Current Affairs Analysis — 2027-01-01",
   "show_desc": "Auto-updated daily via GitHub Actions RSS feed for SUC COACHING CENTRE.",
   "articles": [
     {
@@ -36,70 +36,48 @@
     },
     {
       "category": "National",
-      "headline": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
-      "summary": "This is unlike the investment commitments made by Canada, the EFTA nations, and New Zealand in their respective trade deals with India, under which India can suspend tariff concessions if the commitments are not met",
-      "link": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece"
+      "headline": "Over 7,000 youths provided jobs in NTR District in 2026",
+      "summary": "NTR District stands fourth in State Domestic Product, with a per capita income of ₹3,50,987 crore, while it occupies third place in Gross District Domestic Product, says Collector Lakshmisha",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/over-7000-youths-provided-jobs-in-ntr-district-in-2026/article71877132.ece"
     },
     {
       "category": "National",
-      "headline": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
-      "summary": "Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission; they will not have voting rights or the authority to sign its decisions",
-      "link": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece"
+      "headline": "In Visakhapatnam, unchecked effluents and plastic waste threatening the food chain",
+      "summary": "From municipal sewage outlets at Varun Beach to the gills and livers of locally caught sardines and mackerel, “synthetic chemicals” and microplastics are turning up in Visakhapatnam’s seawater, beach sand, and everyday seafood. Experts warn that the city’s unchecked effluents and",
+      "link": "https://www.thehindu.com/news/cities/Visakhapatnam/in-visakhapatnam-unchecked-effluents-and-plastic-waste-threatening-the-food-chain/article71877820.ece"
     },
     {
       "category": "National",
-      "headline": "Infra push, conservation and early summer preparedness in focus for Hyderabad water board",
-      "summary": "The Godavari Phase II and III project, launched in September 2025 at a cost of ₹7,360 crore, aims to bring 20 tmc ft of water from Mallannasagar, of which 17.5 tmc or about 300 mgd water has been earmarked for drinking purposes",
-      "link": "https://www.thehindu.com/news/cities/Hyderabad/infra-push-conservation-and-early-summer-preparedness-in-focus-for-hyderabad-water-board/article71872834.ece"
+      "headline": "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
+      "summary": "The acquisition involved the purchase of L&T’s entire equity stake for ₹1,461.47 crore and the proposed refinancing of outstanding debt amounting to ₹13,538.53 crore — details yet to be made public",
+      "link": "https://www.thehindu.com/news/cities/Hyderabad/big-decisions-ahead-in-2027-for-hyderabad-metro-rail-expansion/article71875588.ece"
     },
     {
       "category": "National",
-      "headline": "Labour shortage hits MSMEs in Tiruppur and Coimbatore",
-      "summary": "In the micro units in Coimbatore too, the shortage is about 30% to 40%. Several industries are investing in robots and automation in the MSMEs",
-      "link": "https://www.thehindu.com/news/cities/Coimbatore/labour-shortage-hits-msmes-in-tiruppur-and-coimbatore/article71871764.ece"
+      "headline": "The crisis of bonded labour in Telangana: Breaking free, falling through the cracks",
+      "summary": "From brick kilns and construction sites to makeshift labour camps, bonded workers in Telangana are being rescued from years of exploitation. But the numbers tell a complicated story: of the 357 workers rescued between 2023 and 2026, only 21 received full rehabilitation while no e",
+      "link": "https://www.thehindu.com/news/national/telangana/the-crisis-of-bonded-labour-in-telangana-breaking-free-falling-through-the-cracks/article71877826.ece"
     },
     {
       "category": "National",
-      "headline": "AI-powered cameras to help police manage crowds during New Year’s Eve celebrations in Bengaluru",
-      "summary": "The police have drawn up an elaborate security and traffic management plan, deploying over 20,000 police personnel and 1,000 civil defence volunteers across the city on Friday",
-      "link": "https://www.thehindu.com/news/national/karnataka/ai-powered-cameras-to-help-police-manage-crowds-during-new-years-eve-celebrations-in-bengaluru/article71871891.ece"
+      "headline": "Chennai rings in 2027 with celebrations; elaborate police security in place",
+      "summary": "The Greater Chennai Police made elaborate security arrangements across the city to ensure peaceful celebrations. Police Commissioner A. Amalraj inspected the security arrangements at key locations",
+      "link": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece"
     },
     {
       "category": "International",
-      "headline": "Trump has formally notified Congress of Cuba strikes, calls attack ’limited, measured, planned’",
-      "summary": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United States’ interests both at home and abroad and in furtherance of the United",
-      "link": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece"
+      "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+      "summary": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet",
+      "link": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece"
     },
     {
       "category": "International",
-      "headline": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
-      "summary": "A panel of New Mexico lawmakers has released a final report on whether local authorities turned a blind eye to trafficking and sexual abuse at Jeffrey Epstein’s sprawling Zorro Ranch",
-      "link": "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece"
+      "headline": "New Year celebrations LIVE: India rings in 2027",
+      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
     }
   ],
   "questions": [
-    {
-      "q": "Which constitutional body conducts civil services examinations in Assam?",
-      "options": [
-        "UPSC",
-        "APSC",
-        "SSC",
-        "RBI"
-      ],
-      "answer": 1,
-      "exp": "The Assam Public Service Commission (APSC) conducts state-level civil services examinations in Assam."
-    },
-    {
-      "q": "Which river forms Majuli, one of the world's largest inhabited river islands?",
-      "options": [
-        "Barak",
-        "Brahmaputra",
-        "Subansiri",
-        "Kopili"
-      ],
-      "answer": 1,
-      "exp": "Majuli is situated on the Brahmaputra River in Assam."
-    },
     {
       "q": "Kaziranga National Park is most famous for protecting which species?",
       "options": [
@@ -110,6 +88,28 @@
       ],
       "answer": 1,
       "exp": "Kaziranga National Park in Assam is a UNESCO World Heritage Site renowned for the Great Indian One-Horned Rhinoceros."
+    },
+    {
+      "q": "Which scheme primarily focuses on expanding renewable energy transmission capacity in India?",
+      "options": [
+        "Green Energy Corridor",
+        "PM-KISAN",
+        "AMRUT 2.0",
+        "PMGSY"
+      ],
+      "answer": 0,
+      "exp": "The Green Energy Corridor strengthens grid infrastructure to evacuate renewable power into the national grid."
+    },
+    {
+      "q": "Which feature supports small-value digital payments on feature phones or low-connectivity setups in India?",
+      "options": [
+        "NEFT",
+        "RTGS",
+        "UPI123Pay / UPI Lite",
+        "SWIFT"
+      ],
+      "answer": 2,
+      "exp": "UPI Lite and UPI123Pay are designed to make small-value and accessible digital transactions easier."
     }
   ]
 }
