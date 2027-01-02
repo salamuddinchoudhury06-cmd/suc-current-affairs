@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "youtube_id": "",
-  "show_title": "Daily Current Affairs Analysis — 2027-01-01",
+  "show_title": "Daily Current Affairs Analysis — 2027-01-02",
   "show_desc": "Auto-updated daily via GitHub Actions RSS feed for SUC COACHING CENTRE.",
   "articles": [
     {
@@ -36,59 +36,48 @@
     },
     {
       "category": "National",
-      "headline": "Over 7,000 youths provided jobs in NTR District in 2026",
-      "summary": "NTR District stands fourth in State Domestic Product, with a per capita income of ₹3,50,987 crore, while it occupies third place in Gross District Domestic Product, says Collector Lakshmisha",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/over-7000-youths-provided-jobs-in-ntr-district-in-2026/article71877132.ece"
+      "headline": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+      "summary": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece"
     },
     {
       "category": "National",
-      "headline": "In Visakhapatnam, unchecked effluents and plastic waste threatening the food chain",
-      "summary": "From municipal sewage outlets at Varun Beach to the gills and livers of locally caught sardines and mackerel, “synthetic chemicals” and microplastics are turning up in Visakhapatnam’s seawater, beach sand, and everyday seafood. Experts warn that the city’s unchecked effluents and",
-      "link": "https://www.thehindu.com/news/cities/Visakhapatnam/in-visakhapatnam-unchecked-effluents-and-plastic-waste-threatening-the-food-chain/article71877820.ece"
+      "headline": "Karnataka gets new Chief Justice",
+      "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece"
     },
     {
       "category": "National",
-      "headline": "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
-      "summary": "The acquisition involved the purchase of L&T’s entire equity stake for ₹1,461.47 crore and the proposed refinancing of outstanding debt amounting to ₹13,538.53 crore — details yet to be made public",
-      "link": "https://www.thehindu.com/news/cities/Hyderabad/big-decisions-ahead-in-2027-for-hyderabad-metro-rail-expansion/article71875588.ece"
+      "headline": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+      "summary": "Rescue operations had to be halted as darkness set in and bad weather continued",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
     },
     {
       "category": "National",
-      "headline": "The crisis of bonded labour in Telangana: Breaking free, falling through the cracks",
-      "summary": "From brick kilns and construction sites to makeshift labour camps, bonded workers in Telangana are being rescued from years of exploitation. But the numbers tell a complicated story: of the 357 workers rescued between 2023 and 2026, only 21 received full rehabilitation while no e",
-      "link": "https://www.thehindu.com/news/national/telangana/the-crisis-of-bonded-labour-in-telangana-breaking-free-falling-through-the-cracks/article71877826.ece"
+      "headline": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+      "summary": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
+      "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece"
     },
     {
       "category": "National",
-      "headline": "Chennai rings in 2027 with celebrations; elaborate police security in place",
-      "summary": "The Greater Chennai Police made elaborate security arrangements across the city to ensure peaceful celebrations. Police Commissioner A. Amalraj inspected the security arrangements at key locations",
-      "link": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece"
+      "headline": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+      "summary": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far",
+      "link": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
     },
     {
       "category": "International",
-      "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-      "summary": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet",
-      "link": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece"
+      "headline": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
+      "summary": "Iranian state media reports explosions in Tehran and other cities",
+      "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
     },
     {
       "category": "International",
-      "headline": "New Year celebrations LIVE: India rings in 2027",
-      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+      "headline": "U.S. allies, including Saudi Arabia, urged restraint before renewed strikes on Iran",
+      "summary": "British Prime Minister Andy Burnham spoke to Mr. Trump on Friday (January 1, 2027) evening to discuss the conflict in the West Asia and urged restraint on all sides, his office said in a statement.",
+      "link": "https://www.thehindu.com/news/international/us-allies-urged-restraint-before-strikes-on-iran/article71882521.ece"
     }
   ],
   "questions": [
-    {
-      "q": "Kaziranga National Park is most famous for protecting which species?",
-      "options": [
-        "Snow Leopard",
-        "Great Indian One-Horned Rhinoceros",
-        "Asiatic Lion",
-        "Hangul"
-      ],
-      "answer": 1,
-      "exp": "Kaziranga National Park in Assam is a UNESCO World Heritage Site renowned for the Great Indian One-Horned Rhinoceros."
-    },
     {
       "q": "Which scheme primarily focuses on expanding renewable energy transmission capacity in India?",
       "options": [
@@ -110,6 +99,17 @@
       ],
       "answer": 2,
       "exp": "UPI Lite and UPI123Pay are designed to make small-value and accessible digital transactions easier."
+    },
+    {
+      "q": "Which constitutional body conducts civil services examinations in Assam?",
+      "options": [
+        "UPSC",
+        "APSC",
+        "SSC",
+        "RBI"
+      ],
+      "answer": 1,
+      "exp": "The Assam Public Service Commission (APSC) conducts state-level civil services examinations in Assam."
     }
   ]
 }
